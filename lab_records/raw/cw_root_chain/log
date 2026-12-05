@@ -1,0 +1,12 @@
+axis_mask=262144 initial_core=572 core_rank=10 pool=130172
+improvement epoch=0 size=638 unfrozen_pool=370
+improvement epoch=4 size=639 unfrozen_pool=605
+improvement epoch=8 size=640 unfrozen_pool=693
+verified_size=640 epochs=36 rounds=700 seed=7702
+axis_mask=262144 initial_core=569 core_rank=10 pool=130172
+improvement epoch=26 size=641 unfrozen_pool=711
+verified_size=641 epochs=86 rounds=650 seed=9001
+axis_mask=262144 initial_core=568 core_rank=10 pool=130172
+improvement epoch=37 size=642 unfrozen_pool=1070
+verified_size=642 epochs=53 rounds=700 seed=9003
+PASS: rebuilt primary 642 byte for byte from Allen seed.

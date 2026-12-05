@@ -1,0 +1,61 @@
+{
+  "arms": {
+    "community": {
+      "rooms": 48,
+      "improved": 5,
+      "mean_capped_first_slots": 270.5,
+      "distinct_patches_total": 5,
+      "successful_slots": 5,
+      "successes_using_peer_clue": 0,
+      "total_proposal_slots": 13824,
+      "total_distance_checks": 2214144
+    },
+    "private": {
+      "rooms": 48,
+      "improved": 5,
+      "mean_capped_first_slots": 270.5,
+      "distinct_patches_total": 5,
+      "successful_slots": 5,
+      "successes_using_peer_clue": 0,
+      "total_proposal_slots": 13824,
+      "total_distance_checks": 2214144
+    },
+    "pooled": {
+      "rooms": 48,
+      "improved": 5,
+      "mean_capped_first_slots": 270.5,
+      "distinct_patches_total": 5,
+      "successful_slots": 5,
+      "successes_using_peer_clue": 0,
+      "total_proposal_slots": 13824,
+      "total_distance_checks": 2214144
+    },
+    "scrambled": {
+      "rooms": 48,
+      "improved": 5,
+      "mean_capped_first_slots": 270.5,
+      "distinct_patches_total": 5,
+      "successful_slots": 5,
+      "successes_using_peer_clue": 0,
+      "total_proposal_slots": 13824,
+      "total_distance_checks": 2214144
+    },
+    "fixed": {
+      "rooms": 48,
+      "improved": 5,
+      "mean_capped_first_slots": 270.5,
+      "distinct_patches_total": 5,
+      "successful_slots": 5,
+      "successes_using_peer_clue": 0,
+      "total_proposal_slots": 13824,
+      "total_distance_checks": 2214144
+    }
+  },
+  "primary": {
+    "faster_community": 0,
+    "faster_private": 0,
+    "ties": 48,
+    "mean_slots_saved": 0.0,
+    "sign_test_p": 1.0
+  }
+}

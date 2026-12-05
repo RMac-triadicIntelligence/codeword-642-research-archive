@@ -1,0 +1,111 @@
+{
+  "source": "a32.12.15.640H",
+  "source_sha256": "dee87224b741082922658d6a59bb5618bf711abf50df6bf24c484b5ddf95f200",
+  "stages": [
+    {
+      "source": "core_102.hex",
+      "input_sha256": "c14f21fa9480c0c797a58e763622c3385b67198172a73ab9abacaeb006285293",
+      "output": "alternate_640.hex",
+      "output_sha256": "18cb45733028206f2be8630252528e1d8d53df34d9e310d242f16706c14fcbd4",
+      "epochs": 36,
+      "rounds_per_epoch": 700,
+      "seed": 7702,
+      "mode": "standard",
+      "solver_stdout": [
+        "axis_mask=262144 initial_core=572 core_rank=10 pool=130172",
+        "improvement epoch=0 size=638 unfrozen_pool=370",
+        "improvement epoch=4 size=639 unfrozen_pool=605",
+        "improvement epoch=8 size=640 unfrozen_pool=693",
+        "verified_size=640 epochs=36 rounds=700 seed=7702"
+      ]
+    },
+    {
+      "source": "alternate_640.hex",
+      "input_sha256": "18cb45733028206f2be8630252528e1d8d53df34d9e310d242f16706c14fcbd4",
+      "output": "alternate_641.hex",
+      "output_sha256": "7114a1cc6b6deb481d517c3b713c75ccad35596d5dd1a53bb1f8d42fdb2dbd24",
+      "epochs": 86,
+      "rounds_per_epoch": 650,
+      "seed": 9001,
+      "mode": "guided",
+      "solver_stdout": [
+        "axis_mask=262144 initial_core=569 core_rank=10 pool=130172",
+        "improvement epoch=26 size=641 unfrozen_pool=711",
+        "verified_size=641 epochs=86 rounds=650 seed=9001"
+      ]
+    },
+    {
+      "source": "alternate_641.hex",
+      "input_sha256": "7114a1cc6b6deb481d517c3b713c75ccad35596d5dd1a53bb1f8d42fdb2dbd24",
+      "output": "alternate_642.hex",
+      "output_sha256": "3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576",
+      "epochs": 53,
+      "rounds_per_epoch": 700,
+      "seed": 9003,
+      "mode": "guided",
+      "solver_stdout": [
+        "axis_mask=262144 initial_core=568 core_rank=10 pool=130172",
+        "improvement epoch=37 size=642 unfrozen_pool=1070",
+        "verified_size=642 epochs=53 rounds=700 seed=9003"
+      ]
+    },
+    {
+      "source": "alternate_641.hex",
+      "input_sha256": "7114a1cc6b6deb481d517c3b713c75ccad35596d5dd1a53bb1f8d42fdb2dbd24",
+      "output": "wide_642.hex",
+      "output_sha256": "b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad",
+      "epochs": 95,
+      "rounds_per_epoch": 550,
+      "seed": 9004,
+      "mode": "wide",
+      "solver_stdout": [
+        "axis_mask=262144 initial_core=568 core_rank=10 pool=130172",
+        "improvement epoch=61 size=642 unfrozen_pool=1083",
+        "verified_size=642 epochs=95 rounds=550 seed=9004"
+      ]
+    }
+  ],
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+    "machine": "x86_64"
+  },
+  "normalized_source_sha256": "71b88f6efcfcf8dd8ab44965a0b54a9318cb61d238ee7f3c0a9b3a904b5e539e",
+  "core_screen": {
+    "sample_count": 527,
+    "random_seed": 87,
+    "spectrum_sha256": "36c818d4897f3bfd460fcaa2b9e7e2141e8677e1e0828a7da8f0674cbc70d152",
+    "selected": "core_102.hex",
+    "selected_core_sha256": "c14f21fa9480c0c797a58e763622c3385b67198172a73ab9abacaeb006285293"
+  },
+  "solver_source_sha256": "8f46e21f9c09dac038881415fac608e35ed460ee363622b245627fd0ff14d29c",
+  "all_pairs": {
+    "pairs_per_book": 205761,
+    "minima": [
+      12,
+      12
+    ],
+    "shared_words": 639,
+    "guided_distance_histogram": {
+      "12": 57424,
+      "14": 709,
+      "16": 105379,
+      "18": 501,
+      "20": 41026,
+      "22": 47,
+      "24": 674,
+      "26": 1
+    },
+    "wide_distance_histogram": {
+      "12": 57330,
+      "14": 739,
+      "16": 105398,
+      "18": 515,
+      "20": 41046,
+      "22": 47,
+      "24": 686
+    }
+  },
+  "status": "PASS"
+}

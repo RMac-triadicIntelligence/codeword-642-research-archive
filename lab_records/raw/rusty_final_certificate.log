@@ -1,0 +1,11 @@
+codewords.hex — PASS: 642 distinct 32-bit words, each with exactly 15 ones.
+All 205,761 pairs checked twice. Minimum Hamming distance 12.
+Pair counts by distance: {12: 57424, 14: 709, 16: 105379, 18: 501, 20: 41026, 22: 47, 24: 674, 26: 1}
+Canonical SHA-256: 3a1bbb3c021acc9d922ee1edbf05006fec6dc074a0025284b89d48657266a576
+Verified lower bound: A(32,12,15) >= 642.
+second_codewords.hex — PASS: 642 distinct 32-bit words, each with exactly 15 ones.
+All 205,761 pairs checked twice. Minimum Hamming distance 12.
+Pair counts by distance: {12: 57330, 14: 739, 16: 105398, 18: 515, 20: 41046, 22: 47, 24: 686}
+Canonical SHA-256: b6700402253fd389c7b2cc93babfb547a40f53a532aa48b2ac623a8ac06b35ad
+Verified lower bound: A(32,12,15) >= 642.
+The pair-distance histograms differ. The two constructions are inequivalent under any Hamming isometry.

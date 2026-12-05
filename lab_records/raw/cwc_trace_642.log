@@ -1,0 +1,3 @@
+axis_mask=262144 initial_core=568 core_rank=10 pool=130172
+improvement epoch=37 size=642 unfrozen_pool=1070
+MATCHES 642 SNAPSHOT AFTER 53 EPOCHS

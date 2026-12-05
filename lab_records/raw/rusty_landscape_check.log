@@ -1,0 +1,28 @@
+low_weight 0, cumulative 16
+low_weight 1, cumulative 1936
+low_weight 2, cumulative 69136
+low_weight 3, cumulative 1088336
+low_weight 4, cumulative 9038096
+low_weight 5, cumulative 44017040
+low_weight 6, cumulative 135628560
+low_weight 7, cumulative 282861360
+low_weight 8, cumulative 430094160
+low_weight 9, cumulative 521705680
+low_weight 10, cumulative 556684624
+low_weight 11, cumulative 564634384
+low_weight 12, cumulative 565653584
+low_weight 13, cumulative 565720784
+low_weight 14, cumulative 565722704
+low_weight 15, cumulative 565722720
+weight-15 candidates visited: 565722720
+seed words: 640
+new words with 0 blockers: 0
+new words with 1 blockers: 4
+new words with 2 blockers: 151
+new words with 3 blockers: 804
+new words with 4 blockers: 3644
+new words with 5 blockers: 10569
+new words with 6 blockers: 22351
+new words with 7 blockers: 40882
+{"seed_size": 640, "max_removed": 7, "connected_unions_checked": {"0": 1, "1": 4, "2": 150, "3": 944, "4": 6432, "5": 45986, "6": 381492, "7": 3440689}, "unions_with_more_candidates_than_blockers": {"3": 1, "4": 4, "5": 17, "6": 85, "7": 549}, "improving_connected_removal_sets": 0}
+Both full-space scans and the seven-removal trade certificate matched.

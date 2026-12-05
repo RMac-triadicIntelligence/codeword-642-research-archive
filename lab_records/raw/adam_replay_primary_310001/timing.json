@@ -1,0 +1,10 @@
+{
+  "explanation": "Search wall seconds incl. writing trace, excluding common input generation and independent verification. Varies with host.",
+  "seconds": {
+    "community": 0.5230317210007343,
+    "fixed": 0.30966457198155695,
+    "pooled": 0.5006038669998816,
+    "private": 0.47635933399942587,
+    "scrambled": 0.489920460000576
+  }
+}

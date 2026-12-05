@@ -1,0 +1,4 @@
+axis_mask=262144 initial_core=572 core_rank=10 pool=130172
+improvement epoch=0 size=633 unfrozen_pool=339
+improvement epoch=4 size=634 unfrozen_pool=625
+verified_size=634 epochs=8 rounds=380 seed=7305
